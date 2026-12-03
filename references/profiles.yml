@@ -6,3 +6,4 @@ northwind_dw:
       type: duckdb
       path: northwind.duckdb
       threads: 1
+      # ให้รันกี่สคริป

@@ -1,0 +1,103 @@
+
+version: 2
+
+sources:
+  - name: raw
+    description: ข้อมูล Northwind ที่โหลดจาก CSV
+    schema: raw
+    tables:
+      - name: suppliers
+        description: ผู้จำหน่ายสินค้า 
+      
+      - name: employees
+        description: พนักงานขายสินค้า
+
+      - name: shippers
+        description: ผู้จัดส่งสินค้า
+
+      - name: customer
+        description: ลูกค้า
+
+      - name: products
+        description: สินค้า
+
+      - name: orders
+        description: คำสั่งซื้อสินค้า
+
+      - name: order_details
+        description: รายละเอียดคำสั่งซื้อสินค้า
+
+      - name: categories
+        description: หมวดหมู่สินค้า
+
+      - name: territories
+        description: เขตพื้นที่การขาย
+
+      - name: legacy_order_details
+        description: รายละเอียดคำสั่งซื้อสินค้าแบบเก่า
+      
+      - name: legacy_orders
+        description: คำสั่งซื้อสินค้าแบบเก่า
+
+      - name: legacy_products
+        description: สินค้าแบบเก่า
+
+      - name: legacy_suppliers
+        description: ผู้จำหน่ายสินค้าแบบเก่า
+
+      - name: legacy_customers
+        description: ลูกค้าแบบเก่า
+
+      - name: legacy_employees
+        description: พนักงานขายสินค้าแบบเก่า
+
+      - name: legacy_shippers
+        description: ผู้จัดส่งสินค้าแบบเก่า
+
+      - name: fact_sales
+        description: ข้อมูลการขายสินค้า
+
+      - name: customer_orders
+        description: ข้อมูลคำสั่งซื้อของลูกค้า
+
+      - name: product_sales
+        description: ข้อมูลการขายสินค้า
+
+      - name: employee_sales
+        description: ข้อมูลการขายของพนักงาน
+
+      - name: supplier_sales
+        description: ข้อมูลการขายของผู้จำหน่ายสินค้า
+
+      - name: shipper_sales
+        description: ข้อมูลการขายของผู้จัดส่งสินค้า  
+
+      - name: category_sales
+        description: ข้อมูลการขายของหมวดหมู่สินค้า
+
+      - name: territory_sales
+        description: ข้อมูลการขายของเขตพื้นที่การขาย
+
+      - name: sales_summary
+        description: สรุปยอดขายสินค้า
+
+      - name: sales_by_year
+        description: ข้อมูลการขายสินค้าแยกตามปี
+
+      - name: sales_by_month
+        description: ข้อมูลการขายสินค้าแยกตามเดือน
+
+      - name: sales_by_quarter
+        description: ข้อมูลการขายสินค้าแยกตามไตรมาส
+
+      - name: order_summary
+        description: สรุปคำสั่งซื้อสินค้า
+
+      - name: order_details_summary
+        description: สรุปรายละเอียดคำสั่งซื้อสินค้า 
+
+      - name: customer_summary
+        description: สรุปลูกค้า
+
+      - name: employee_summary
+        description: สรุปพนักงานขายสินค้า
